@@ -1,0 +1,28 @@
+name: MP4ToMOVConverter
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "11.0"
+  developmentLanguage: en
+  xcodeVersion: "13.0"
+
+targets:
+  MP4ToMOVConverter:
+    type: application
+    platform: macOS
+    sources:
+      - path: MP4ToMOVConverter
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.MP4ToMOVConverter
+      PRODUCT_NAME: MP4ToMOVConverter
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+      SWIFT_VERSION: "5.9"
+      INFOPLIST_FILE: MP4ToMOVConverter/Info.plist
+    info:
+      path: MP4ToMOVConverter/Info.plist
+      properties:
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "11.0"
+        NSHumanReadableCopyright: "Copyright © 2024. All rights reserved."
+
